@@ -5,6 +5,16 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## Unreleased
+
+- Add `--json` flag to commands `settings:get` and `settings:set`
+
+  The default behaviour for `settings:get` has changed for non-strings values:
+  previously they were casted as strings before being printed, now they are
+  always printed as JSON
+
+- `settings:set` arguments are now both required and not asked interactively
+
 ## [0.6.0] - 2026-11-17
 
 - Add `module:update` command to update (and upgrade) a module
