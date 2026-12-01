@@ -40,6 +40,11 @@ class SettingsSetCommand extends Command
             }
         }
 
+        if ($value === null) {
+            $output->writeln('Error: null is not a valid setting value');
+            return Command::FAILURE;
+        }
+
         $settings->set($id, $value);
 
         return Command::SUCCESS;
