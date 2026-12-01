@@ -2,6 +2,10 @@
 
 A command line interface for Omeka S
 
+## Requirements
+
+- PHP >= 8.0
+
 ## Quick start
 
 1. Download `omekasc.phar` from the
