@@ -46,6 +46,8 @@ class SettingsGetCommand extends Command
             try {
                 $json_encode_flags = JSON_THROW_ON_ERROR;
                 $json_encode_flags |= JSON_PRETTY_PRINT;
+                $json_encode_flags |= JSON_UNESCAPED_SLASHES;
+                $json_encode_flags |= JSON_UNESCAPED_UNICODE;
                 $json = json_encode($value, $json_encode_flags);
                 $output->writeln($json);
             } catch (\Throwable $e) {
