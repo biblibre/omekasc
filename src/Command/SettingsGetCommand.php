@@ -43,7 +43,15 @@ class SettingsGetCommand extends Command
         if (is_string($value) && !$input->getOption('json')) {
             $output->writeln($value);
         } else {
-            $output->writeln(json_encode($value, JSON_PRETTY_PRINT));
+            try {
+                $json_encode_flags = JSON_THROW_ON_ERROR;
+                $json_encode_flags |= JSON_PRETTY_PRINT;
+                $json = json_encode($value, $json_encode_flags);
+                $output->writeln($json);
+            } catch (\Throwable $e) {
+                $output->writeln(sprintf("Error: Failed to encode setting value as JSON: %s", $e->getMessage()));
+                return Command::FAILURE;
+            }
         }
 
         return Command::SUCCESS;
