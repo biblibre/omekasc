@@ -44,6 +44,7 @@ db:migrate          Run pending database migrations
 module:activate     Activate a module
 module:deactivate   Deactivate a module
 module:install      Install a module
+module:status       Show the state of one or all modules
 module:uninstall    Uninstall a module
 module:update       Update a module
 module:upgrade      Upgrade a module

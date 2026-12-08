@@ -19,6 +19,7 @@ $application->add(new Command\DbMigrateCommand());
 $application->add(new Command\ModuleActivateCommand());
 $application->add(new Command\ModuleDeactivateCommand());
 $application->add(new Command\ModuleInstallCommand());
+$application->add(new Command\ModuleStatusCommand());
 $application->add(new Command\ModuleUninstallCommand());
 $application->add(new Command\ModuleUpgradeCommand());
 $application->add(new Command\ModuleUpdateCommand());
