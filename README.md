@@ -14,7 +14,7 @@ A command line interface for Omeka S
 
    ```
    mkdir -p ~/.local/bin
-   wget -O ~/.local/bin/omekasc https://github.com/biblibre/omekasc/releases/download/v0.8.0/omekasc.phar
+   wget -O ~/.local/bin/omekasc https://github.com/biblibre/omekasc/releases/download/v0.8.1/omekasc.phar
    chmod +x ~/.local/bin/omekasc
    ```
 

@@ -5,7 +5,7 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## Unreleased
+## [0.8.1] - 2026-12-09
 
 - Make omekasc compatible with PHP 7.4 to be able to upgrade older systems
 
@@ -53,6 +53,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 Initial release
 
+[0.8.1]: https://github.com/biblibre/omekasc/releases/tag/v0.8.1
 [0.8.0]: https://github.com/biblibre/omekasc/releases/tag/v0.8.0
 [0.7.0]: https://github.com/biblibre/omekasc/releases/tag/v0.7.0
 [0.6.0]: https://github.com/biblibre/omekasc/releases/tag/v0.6.0
