@@ -4,7 +4,7 @@ A command line interface for Omeka S
 
 ## Requirements
 
-- PHP >= 8.0
+- PHP >= 7.4
 
 ## Quick start
 

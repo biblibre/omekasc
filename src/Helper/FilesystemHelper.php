@@ -83,7 +83,7 @@ class FilesystemHelper extends Helper
         }
 
         if (!is_dir($to)) {
-            if (mkdir($to, recursive: true) === false) {
+            if (mkdir($to, 0777, true) === false) {
                 throw new \Exception(sprintf("Failed to create directory '%s'", $to));
             }
             $permissions = fileperms($from);

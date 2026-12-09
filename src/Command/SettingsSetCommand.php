@@ -33,7 +33,7 @@ class SettingsSetCommand extends Command
 
         if ($input->getOption('json')) {
             try {
-                $value = json_decode($value, true, flags: JSON_THROW_ON_ERROR);
+                $value = json_decode($value, true, 512, JSON_THROW_ON_ERROR);
             } catch (\Throwable $e) {
                 $output->writeln(sprintf('Error: Failed to parse value as JSON: %s', $e->getMessage()));
                 return Command::FAILURE;

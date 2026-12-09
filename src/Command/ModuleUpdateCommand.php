@@ -256,7 +256,7 @@ class ModuleUpdateCommand extends Command
     protected function getIniValue(string $modulePath, string $key)
     {
         $iniFilepath = $modulePath . '/config/module.ini';
-        $config = parse_ini_file($iniFilepath, process_sections: true);
+        $config = parse_ini_file($iniFilepath, true);
         if ($config === false) {
             throw new \Exception(sprintf("Failed to parse INI file '%s'", $iniFilepath));
         }

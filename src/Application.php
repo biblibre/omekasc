@@ -12,7 +12,7 @@ class Application extends \Symfony\Component\Console\Application
     {
         $io = (new OmekaStyle($input, $output))->getErrorStyle();
 
-        $path = $input->getParameterOption(['--working-dir', '-C'], default: null, onlyParams: true);
+        $path = $input->getParameterOption(['--working-dir', '-C'], null, true);
         if ($path !== null) {
             if (!is_dir($path)) {
                 $io->error(sprintf("Path \"%s\" does not exists or is not a directory.", $path));

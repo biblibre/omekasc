@@ -240,7 +240,10 @@ class OmekaStyle extends OutputStyle
         return $this->progressBar;
     }
 
-    private function createMessage(string|iterable $message, ?string $type = null, ?string $style = null, bool $escape = true): array
+    /**
+     * @var string|iterable $message
+     */
+    private function createMessage($message, ?string $type = null, ?string $style = null, bool $escape = true): array
     {
         $message = !is_iterable($message) ? [$message] : $message;
 

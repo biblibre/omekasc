@@ -5,6 +5,10 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## Unreleased
+
+- Make omekasc compatible with PHP 7.4 to be able to upgrade older systems
+
 ## [0.8.0] - 2026-12-08
 
 - Add `module:status` command to show the state of one or all modules, with
